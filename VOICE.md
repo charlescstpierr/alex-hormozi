@@ -107,3 +107,4 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 76. "Investing is the last thing you do, not the first thing you do." (2025) [V73]
 77. "I hated being a wantrepreneur. I hated being a wannabe." (2023) [V74]
 
+78. "Anything that looks easy only looks easy because you haven't done it yet. No one is more confident than the ignorant." (2026) [V75]
