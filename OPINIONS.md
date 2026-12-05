@@ -112,7 +112,10 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - (2026-09) I capped AI budgets internally: unlimited budgets create unlimited waste. (2026) [O77]
 - Deciding something isn't a priority beats automating it. (2026) [O78]
 - In an AI future, bravery is worth more than intelligence. (2025) [O79]
-- (2026-12) Every new hire should get a bucket of AI skills loaded from the department and come with a bucket of AI skills to contribute, so every person raises the team's output and the team raises every person's. (2026) [O179]
+- (2026-12) Every new hire should get a bucket of AI skills loaded from the department and come with a bucket of AI skills to contribute, so every person raises the team's output and the team raises every person's. (2026) [O184]
+- The cost of settling is higher than the cost of failure because settling is permanent. (2026) [O185]
+- When you pursue bigger opportunities, expect stronger competition; that's a feature of going big, not a bug. (2026) [O186]
+- No matter what business you're in, you don't have enough young hungry people. (2026) [O187]
 
 ## Work and hours
 

@@ -108,3 +108,5 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 77. "I hated being a wantrepreneur. I hated being a wannabe." (2023) [V74]
 
 78. "Anything that looks easy only looks easy because you haven't done it yet. No one is more confident than the ignorant." (2026) [V75]
+79. "Every new hire should get a bucket of AI skills loaded from the department and they should come with a bucket of AI skills they can contribute." (2026) [V79]
+80. "The cost of settling is higher than the cost of failure because settling is permanent." (2026) [V80]
