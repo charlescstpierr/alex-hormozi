@@ -112,6 +112,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - (2026-09) I capped AI budgets internally: unlimited budgets create unlimited waste. (2026) [O77]
 - Deciding something isn't a priority beats automating it. (2026) [O78]
 - In an AI future, bravery is worth more than intelligence. (2025) [O79]
+- (2026-12) Every new hire should get a bucket of AI skills loaded from the department and come with a bucket of AI skills to contribute, so every person raises the team's output and the team raises every person's. (2026) [O179]
 
 ## Work and hours
 
