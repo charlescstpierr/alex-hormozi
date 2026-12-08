@@ -116,6 +116,10 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - The cost of settling is higher than the cost of failure because settling is permanent. (2026) [O185]
 - When you pursue bigger opportunities, expect stronger competition; that's a feature of going big, not a bug. (2026) [O186]
 - No matter what business you're in, you don't have enough young hungry people. (2026) [O187]
+- Growth is like an accordion: you grow, then you contract. A leading indicator of low standards is expanding without any cutting. It's impossible to get every hire, product, and initiative right; if you aren't cutting, you have cancers draining you, and you don't know it yet. (2026) [O190]
+- Weirdness is a prerequisite for greatness. There is no default setting for extraordinary; you have to think for yourself, and that means you're not normal. (2026) [O191]
+- You will be judged based on how right you are on your good calls more than how wrong you are on bad calls you make. Meta spent $30B on the metaverse but Muse worked, so who cares. (2026) [O192]
+- Hard conversations are called hard conversations because they're hard to start, not hard to have. Once you've stated the truth, the rest comes naturally; you just have to say the truth faster. (2026) [O193]
 - I used to think centralization was cheaper, but if you have two revenue lines, it's better to have two teams fully focused. Yes it's more payroll, but they'll move so much faster because they don't need to constantly coordinate. You'll pay more and get more. (2026) [O188]
 
 ## Work and hours

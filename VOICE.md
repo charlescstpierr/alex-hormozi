@@ -112,3 +112,7 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 80. "The cost of settling is higher than the cost of failure because settling is permanent." (2026) [V80]
 81. "I used to think centralization was cheaper. / But if you have two revenue lines, it’s better to have two teams fully focused." (2026) [V81]
 82. "Like parenting, values are caught not taught. / Modeling > explanation." (2026) [V82]
+83. "Growth is like an accordion. You grow. Then you contract." (2026) [V83]
+84. "Weirdness is a prerequisite for greatness." (2026) [V84]
+85. "You will be judged based on how right you are on your good calls more than how wrong you are on bad calls you make." (2026) [V85]
+86. "You just have to say the truth faster." (2026) [V86]
