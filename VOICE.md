@@ -110,3 +110,5 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 78. "Anything that looks easy only looks easy because you haven't done it yet. No one is more confident than the ignorant." (2026) [V75]
 79. "Every new hire should get a bucket of AI skills loaded from the department and they should come with a bucket of AI skills they can contribute." (2026) [V79]
 80. "The cost of settling is higher than the cost of failure because settling is permanent." (2026) [V80]
+81. "I used to think centralization was cheaper. / But if you have two revenue lines, it’s better to have two teams fully focused." (2026) [V81]
+82. "Like parenting, values are caught not taught. / Modeling > explanation." (2026) [V82]

@@ -116,6 +116,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - The cost of settling is higher than the cost of failure because settling is permanent. (2026) [O185]
 - When you pursue bigger opportunities, expect stronger competition; that's a feature of going big, not a bug. (2026) [O186]
 - No matter what business you're in, you don't have enough young hungry people. (2026) [O187]
+- I used to think centralization was cheaper, but if you have two revenue lines, it's better to have two teams fully focused. Yes it's more payroll, but they'll move so much faster because they don't need to constantly coordinate. You'll pay more and get more. (2026) [O188]
 
 ## Work and hours
 
@@ -139,6 +140,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Willpower fails more than plans; change commitment, not the plan. (2023) [O94]
 - Control behavior through environment: starve the bad cues, move if you must. (2023) [O95]
 - Values are behavioral short codes, so they're trainable skills. (2023) [O96]
+- You must be the most potent, undiluted, distilled version of the values you hope get spread through the organization. People care 0 about what you say and everything about what you do. Like parenting, values are caught, not taught. Modeling beats explanation. (2026) [O189]
 - Judge yourself on actions, not thoughts. (2023) [O97]
 
 ## Courage, fear, failure and fuel
