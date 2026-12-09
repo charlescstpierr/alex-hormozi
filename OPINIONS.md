@@ -116,6 +116,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - The cost of settling is higher than the cost of failure because settling is permanent. (2026) [O185]
 - When you pursue bigger opportunities, expect stronger competition; that's a feature of going big, not a bug. (2026) [O186]
 - No matter what business you're in, you don't have enough young hungry people. (2026) [O187]
+- Hot take: hiring for experience is a mistake. Circumstances never repeat; the situation or the era is different, but experienced hires still copy-paste a solution that doesn't work anymore. And they're not as hungry as someone trying to prove themselves. Smart & hungry > track record. (2026) [O194]
 - Growth is like an accordion: you grow, then you contract. A leading indicator of low standards is expanding without any cutting. It's impossible to get every hire, product, and initiative right; if you aren't cutting, you have cancers draining you, and you don't know it yet. (2026) [O190]
 - Weirdness is a prerequisite for greatness. There is no default setting for extraordinary; you have to think for yourself, and that means you're not normal. (2026) [O191]
 - You will be judged based on how right you are on your good calls more than how wrong you are on bad calls you make. Meta spent $30B on the metaverse but Muse worked, so who cares. (2026) [O192]

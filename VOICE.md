@@ -116,3 +116,5 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 84. "Weirdness is a prerequisite for greatness." (2026) [V84]
 85. "You will be judged based on how right you are on your good calls more than how wrong you are on bad calls you make." (2026) [V85]
 86. "You just have to say the truth faster." (2026) [V86]
+87. "Hot take: Hiring for experience is a mistake. / Circumstances never repeat." (2026) [V87]
+88. "Smart & hungry > track record" (2026) [V88]
