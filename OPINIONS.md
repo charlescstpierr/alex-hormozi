@@ -153,6 +153,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Ignorance isn't blocking you, cowardice is. (2026) [O98]
 - Fear lives in the vague; write down the specific worst case. (2025) [O99]
 - I'd rather be a failure than a coward. (2026) [O100]
+- Your success in life is 99% determined by whether you fear regret or failure more. (2026) [O195]
 - Having nothing to lose is an advantage; it should lower your action threshold. (2023) [O101]
 - Failure is feedback, not judgment. (2025) [O102]
 - Most common failure reasons: never starting, quitting too soon, not enough volume. (2026) [O103]

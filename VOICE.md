@@ -118,3 +118,4 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 86. "You just have to say the truth faster." (2026) [V86]
 87. "Hot take: Hiring for experience is a mistake. / Circumstances never repeat." (2026) [V87]
 88. "Smart & hungry > track record" (2026) [V88]
+89. "Your success in life is 99% determined by whether you fear regret or failure more." (2026) [V89]
