@@ -120,3 +120,5 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 88. "Smart & hungry > track record" (2026) [V88]
 89. "Your success in life is 99% determined by whether you fear regret or failure more." (2026) [V89]
 90. "Everyone wants to be great. / No one wants to suck for five years first." (2026) [V90]
+91. "Everything isnt your fault but it is your problem / No one is coming to save you" (2026) [V91]
+92. "I think every human man or woman just needs to find another person who, when they're around them, just feels like home." (2026) [V92]
