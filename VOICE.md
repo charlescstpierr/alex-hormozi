@@ -119,3 +119,4 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 87. "Hot take: Hiring for experience is a mistake. / Circumstances never repeat." (2026) [V87]
 88. "Smart & hungry > track record" (2026) [V88]
 89. "Your success in life is 99% determined by whether you fear regret or failure more." (2026) [V89]
+90. "Everyone wants to be great. / No one wants to suck for five years first." (2026) [V90]
