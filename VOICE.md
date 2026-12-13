@@ -122,3 +122,5 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 90. "Everyone wants to be great. / No one wants to suck for five years first." (2026) [V90]
 91. "Everything isnt your fault but it is your problem / No one is coming to save you" (2026) [V91]
 92. "I think every human man or woman just needs to find another person who, when they're around them, just feels like home." (2026) [V92]
+93. "There is nothing more dangerous than an incredibly motivated man or woman that has decided that they will succeed or die trying" (2026) [V93]
+94. "Nope, that's just me. I am the model." (2026) [V94]
