@@ -272,3 +272,5 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Everything isn’t your fault, but it is your problem. No one is coming to save you. You don’t deserve anything, and thinking you do makes it less likely you’ll get it. You’ll have to do it yourself, then you start winning. (2026) [O197]
 - Every person needs to find someone who, when they are around them, feels like home. (2026) [O198]
 - The most dangerous person is the one who has decided to succeed or die trying and won't change their mind when it gets hard, inconvenient, or doesn't work the first, second, third, or hundredth time. (2026) [O199]
+- Underrated entrepreneur mistake: making too many good changes at the same time. (2026) [O200]
+- No one cares what you say you're gonna do until you do what you say you're gonna do; skip the saying and go straight to the doing, since it's the only part that matters. (2026) [O201]

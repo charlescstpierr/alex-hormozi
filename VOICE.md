@@ -124,3 +124,5 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 92. "I think every human man or woman just needs to find another person who, when they're around them, just feels like home." (2026) [V92]
 93. "There is nothing more dangerous than an incredibly motivated man or woman that has decided that they will succeed or die trying" (2026) [V93]
 94. "Nope, that's just me. I am the model." (2026) [V94]
+95. "Underrated entrepreneur mistake: / Making too many good changes at the same time." (2026) [V95]
+96. "No one cares what you say you’re gonna do until you do what you say you’re gonna do." (2026) [V96]
