@@ -126,3 +126,5 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 94. "Nope, that's just me. I am the model." (2026) [V94]
 95. "Underrated entrepreneur mistake: / Making too many good changes at the same time." (2026) [V95]
 96. "No one cares what you say you’re gonna do until you do what you say you’re gonna do." (2026) [V96]
+97. "I don’t deserve furniture." (2026) [V97]
+98. "The man I became needed to conquer the boy I was." (2026) [V98]

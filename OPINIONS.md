@@ -274,3 +274,4 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - The most dangerous person is the one who has decided to succeed or die trying and won't change their mind when it gets hard, inconvenient, or doesn't work the first, second, third, or hundredth time. (2026) [O199]
 - Underrated entrepreneur mistake: making too many good changes at the same time. (2026) [O200]
 - No one cares what you say you're gonna do until you do what you say you're gonna do; skip the saying and go straight to the doing, since it's the only part that matters. (2026) [O201]
+- When I was starting out I had no complicated strategy. I hated my life and was willing to do anything, pay anything, and give up anything to change it. I was so disgusted with myself and intolerant of my circumstances that I was willing to sacrifice every comfort to get out. The man I became needed to conquer the boy I was, and that was painful and worth it. (2026) [O202]
