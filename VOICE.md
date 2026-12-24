@@ -128,3 +128,11 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 96. "No one cares what you say you’re gonna do until you do what you say you’re gonna do." (2026) [V96]
 97. "I don’t deserve furniture." (2026) [V97]
 98. "The man I became needed to conquer the boy I was." (2026) [V98]
+
+99. "Anyone can be an entrepreneur in the sunshine. But the real ones are willing to live through nightmares to make their dream come true." (2026) [V99]
+100. "Running a business is like being stuck in a dark room. Thinking you see a tiny light light in thr corner to get out. But as you get closer you realize it's someone with a flashlight who beats the shit out of you...on REPEAT." (2026) [V100]
+101. "If you're not sure what to get an entrepreneur for Christmas: / Buy their product at full price and leave them a review." (2026) [V101]
+102. "The people whose judgment you fear already dont think youre impressive. And never will." (2026) [V102]
+103. "your business will grow faster from firing all the dumb people than it will from hiring more smart people." (2026, podcast) [V103]
+104. "either sell extremely expensive to a select few or something super cheap to everyone. The middle is where people die." (2026, podcast) [V104]
+105. "our data shows that 66% of business owners work on the wrong thing." (2026, podcast) [V105]
