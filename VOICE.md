@@ -136,3 +136,8 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 103. "your business will grow faster from firing all the dumb people than it will from hiring more smart people." (2026, podcast) [V103]
 104. "either sell extremely expensive to a select few or something super cheap to everyone. The middle is where people die." (2026, podcast) [V104]
 105. "our data shows that 66% of business owners work on the wrong thing." (2026, podcast) [V105]
+106. "Whatever you're going through, just remember that you're motherfucking you." (2026) [V106]
+107. "Saying you deserve something is holding your hand out to the cold uncaring universe and expecting it to do something." (2026) [V107]
+108. "You will be compensated in proportion to your courage, relentlessness, and speed far more than your intelligence, talent, or intentions." (2026) [V108]
+109. "The hard truth is that you already know what to do. You're just not doing it violently enough, consistently enough, for a long enough time." (2026) [V109]
+110. "every elite team is built through elimination, not addition." (2026, podcast) [V110]
