@@ -141,3 +141,4 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 108. "You will be compensated in proportion to your courage, relentlessness, and speed far more than your intelligence, talent, or intentions." (2026) [V108]
 109. "The hard truth is that you already know what to do. You're just not doing it violently enough, consistently enough, for a long enough time." (2026) [V109]
 110. "every elite team is built through elimination, not addition." (2026, podcast) [V110]
+111. "One of the most dangerous mistakes beginners make is confusing "trying" with "playing to win." The first allows you to maintain your excuse that nothing ever works for you. The second is a commitment to keep trying until it does. Beginners who do the second don't stay beginners." (2026) [V111]
