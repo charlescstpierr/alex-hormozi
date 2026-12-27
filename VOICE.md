@@ -76,38 +76,6 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 54. "You only have one option left: keep fucking going." (2026) [V54]
 55. "They just look like risk and a shitload of work, with no guarantee of a payoff." (2026) [V55]
 56. "Breakfast of champions: Protein. Caffeine. Nicotine." (2026) [V56]
-
-### Books (free audiobooks, read by me)
-
-57. "make people on offer so good they would feel stupid saying no." (2023) [V57]
-58. "I'm talking heinous amounts of money." (2023) [V58]
-59. "Give away the secrets, sell the implementation." (2023) [V59]
-60. "i cannot lose if i do not quit" (2023) [V60]
-
-### My podcast, solo episodes
-
-61. "hatred is a condition of success." (2019) [V61]
-62. "if all anyone says is that motherfucker worked hard, I don't know what else I would want anyone to say." (2021) [V62]
-63. "Is that your work works on you more than you work on it." (2021) [V63]
-64. "dare greatly motherfucker like what's the point" (2025) [V64]
-65. "the smart move is to fire all five sixes" (2025) [V65]
-66. "I define commitment as the elimination of alternatives." (2024) [V66]
-67. "It is who you marry" (2021) [V67]
-68. "learning how to use AI should become your number one priority, your number two priority, number three priority, and your number ten priority." (2026) [V75]
-69. "you want to be in the resale business, not in the sales business." (2026) [V76]
-70. "It's just calories." (2021) [V77]
-
-### Interviews (my labeled turns)
-
-71. "don't be a powerless bitch. Like, just shrink the gap." (2024) [V68]
-72. "Pain motivates significantly faster and stronger than pleasure does." (2023) [V69]
-73. "in three generations, I'll be forgotten." (2024) [V70]
-74. "You have to be willing to go to zero." (2024) [V71]
-75. "Don't analyze your fuel." (2025) [V72]
-76. "Investing is the last thing you do, not the first thing you do." (2025) [V73]
-77. "I hated being a wantrepreneur. I hated being a wannabe." (2023) [V74]
-
-78. "Anything that looks easy only looks easy because you haven't done it yet. No one is more confident than the ignorant." (2026) [V75]
 79. "Every new hire should get a bucket of AI skills loaded from the department and they should come with a bucket of AI skills they can contribute." (2026) [V79]
 80. "The cost of settling is higher than the cost of failure because settling is permanent." (2026) [V80]
 81. "I used to think centralization was cheaper. / But if you have two revenue lines, it’s better to have two teams fully focused." (2026) [V81]
@@ -128,18 +96,48 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 96. "No one cares what you say you’re gonna do until you do what you say you’re gonna do." (2026) [V96]
 97. "I don’t deserve furniture." (2026) [V97]
 98. "The man I became needed to conquer the boy I was." (2026) [V98]
-
 99. "Anyone can be an entrepreneur in the sunshine. But the real ones are willing to live through nightmares to make their dream come true." (2026) [V99]
 100. "Running a business is like being stuck in a dark room. Thinking you see a tiny light light in thr corner to get out. But as you get closer you realize it's someone with a flashlight who beats the shit out of you...on REPEAT." (2026) [V100]
 101. "If you're not sure what to get an entrepreneur for Christmas: / Buy their product at full price and leave them a review." (2026) [V101]
 102. "The people whose judgment you fear already dont think youre impressive. And never will." (2026) [V102]
-103. "your business will grow faster from firing all the dumb people than it will from hiring more smart people." (2026, podcast) [V103]
-104. "either sell extremely expensive to a select few or something super cheap to everyone. The middle is where people die." (2026, podcast) [V104]
-105. "our data shows that 66% of business owners work on the wrong thing." (2026, podcast) [V105]
 106. "Whatever you're going through, just remember that you're motherfucking you." (2026) [V106]
 107. "Saying you deserve something is holding your hand out to the cold uncaring universe and expecting it to do something." (2026) [V107]
 108. "You will be compensated in proportion to your courage, relentlessness, and speed far more than your intelligence, talent, or intentions." (2026) [V108]
 109. "The hard truth is that you already know what to do. You're just not doing it violently enough, consistently enough, for a long enough time." (2026) [V109]
-110. "every elite team is built through elimination, not addition." (2026, podcast) [V110]
 111. "One of the most dangerous mistakes beginners make is confusing "trying" with "playing to win." The first allows you to maintain your excuse that nothing ever works for you. The second is a commitment to keep trying until it does. Beginners who do the second don't stay beginners." (2026) [V111]
 112. "Be obsessed, but have a short memory." (2026) [V112]
+
+### Books (free audiobooks, read by me)
+
+57. "make people on offer so good they would feel stupid saying no." (2023) [V57]
+58. "I'm talking heinous amounts of money." (2023) [V58]
+59. "Give away the secrets, sell the implementation." (2023) [V59]
+60. "i cannot lose if i do not quit" (2023) [V60]
+
+### My podcast, solo episodes
+
+61. "hatred is a condition of success." (2019) [V61]
+62. "if all anyone says is that motherfucker worked hard, I don't know what else I would want anyone to say." (2021) [V62]
+63. "Is that your work works on you more than you work on it." (2021) [V63]
+64. "dare greatly motherfucker like what's the point" (2025) [V64]
+65. "the smart move is to fire all five sixes" (2025) [V65]
+66. "I define commitment as the elimination of alternatives." (2024) [V66]
+67. "It is who you marry" (2021) [V67]
+68. "learning how to use AI should become your number one priority, your number two priority, number three priority, and your number ten priority." (2026) [V75]
+69. "you want to be in the resale business, not in the sales business." (2026) [V76]
+70. "It's just calories." (2021) [V77]
+103. "your business will grow faster from firing all the dumb people than it will from hiring more smart people." (2026, podcast) [V103]
+104. "either sell extremely expensive to a select few or something super cheap to everyone. The middle is where people die." (2026, podcast) [V104]
+105. "our data shows that 66% of business owners work on the wrong thing." (2026, podcast) [V105]
+110. "every elite team is built through elimination, not addition." (2026, podcast) [V110]
+
+### Interviews (my labeled turns)
+71. "don't be a powerless bitch. Like, just shrink the gap." (2024) [V68]
+72. "Pain motivates significantly faster and stronger than pleasure does." (2023) [V69]
+73. "in three generations, I'll be forgotten." (2024) [V70]
+74. "You have to be willing to go to zero." (2024) [V71]
+75. "Don't analyze your fuel." (2025) [V72]
+76. "Investing is the last thing you do, not the first thing you do." (2025) [V73]
+77. "I hated being a wantrepreneur. I hated being a wannabe." (2023) [V74]
+78. "Anything that looks easy only looks easy because you haven't done it yet. No one is more confident than the ignorant." (2026) [V75]
+
