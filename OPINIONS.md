@@ -289,3 +289,4 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Every elite team is built through elimination, not addition: the worst person on your team communicates the minimum standard to everyone else. Shrinking the delay between knowing what to do and doing it is what makes you a better entrepreneur. (2026) [O213]
 - Split deliverables into one-time value and recurring consumables (high-margin assets clients need every month, like winning ads or curated hot lists). Price consumables for what people would pay standalone—never as a payment plan for drained one-time value, or churn explodes once the upfront value is gone. (2026) [O214]
 - Beginners confuse "trying" with "playing to win": "trying" lets you keep your excuse that nothing ever works for you, while "playing to win" commits to keep trying until it does—and beginners who do the second don't stay beginners. (2026) [O215]
+- Be obsessed, but have a short memory. (2026) [O216]
