@@ -60,6 +60,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Persuasion is making the prospect feel understood. (2023) [O42]
 - Products sell on results from simplicity; services sell on results from skill. (2024) [O43]
 - It's easier to negotiate kindly when you carry the bigger stick. (2024) [O44]
+- Good salesmen try to sell harder; great salesmen try to make buying easier. (2026) [O217]
 
 ## Money models and retention
 
@@ -147,6 +148,8 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Values are behavioral short codes, so they're trainable skills. (2023) [O96]
 - You must be the most potent, undiluted, distilled version of the values you hope get spread through the organization. People care 0 about what you say and everything about what you do. Like parenting, values are caught, not taught. Modeling beats explanation. (2026) [O189]
 - Judge yourself on actions, not thoughts. (2023) [O97]
+- Don't ruminate alone in a room about why you're unhappy; you're meant to go do things, not overthink with too much free time. (2026) [O222]
+- If you don't like your results, change how you spend your time and who you spend it with—drop people, places, and activities that no longer serve you even if they accuse you of changing. (2026) [O223]
 
 ## Courage, fear, failure and fuel
 
@@ -171,6 +174,8 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Take criticism (observable gap) without buying the insult (judgment). (2025) [O112]
 - People stop rooting when you keep winning. (2024) [O113]
 - If someone steals your idea, out-volume them; lawyers are too little too late. (2026) [O114]
+- Enemies give you the gift of motivation; you're a fool to waste it. (2026) [O220]
+- Don't aim for a fair competition—stack the deck as much as legally possible in your favor, then play as hard as you can. "Only losers play fair." (2026) [O221]
 
 ## Money, investing and risk
 
@@ -216,6 +221,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - The truest friendship test is being happy when you do better than them. (2026) [O148]
 - Outgrowing your circle is ambition, not loneliness. (2025) [O149]
 - Network strength is how many powerful allies come in need; become one. (2025) [O150]
+- Measure the strength of a relationship not by how little you fight, but by how quickly you make up: fighting shows you care about the topic, making up shows you care more about the relationship. (2026) [O218]
 
 ## Fitness and health
 
@@ -242,6 +248,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Living an okay life on autopilot terrifies me more than failing over and over. (2024) [O168]
 - If you can't explain why you believe something, it's someone else's belief. (2024) [O169]
 - Successful founders differentiate; no one wins big following the herd. (2026) [O170]
+- You aren't bored and sad—you just haven't given yourself a worthy enough goal. (2026) [O219]
 
 ## Politics
 

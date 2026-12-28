@@ -106,6 +106,13 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 109. "The hard truth is that you already know what to do. You're just not doing it violently enough, consistently enough, for a long enough time." (2026) [V109]
 111. "One of the most dangerous mistakes beginners make is confusing "trying" with "playing to win." The first allows you to maintain your excuse that nothing ever works for you. The second is a commitment to keep trying until it does. Beginners who do the second don't stay beginners." (2026) [V111]
 112. "Be obsessed, but have a short memory." (2026) [V112]
+113. "The difference between good salesmen and great salesmen is that good salesmen try to sell harder, and great salesmen try to make buying easier." (2026) [V113]
+114. "I think you can measure the strength of a relationship not by how little you fight, but how quickly you make up. Fighting shows you care about the topic. Making up shows you care more about the relationship." (2026) [V114]
+115. "You aren't bored and sad. You just haven't given yourself a worthy enough goal." (2026) [V115]
+116. "Your enemies give you the gift of motivation. You are a fool to waste it." (2026) [V116]
+117. "The objective should never be a fair competition. The goal should be to stack the deck as much as legally possible in your favor. Then play as hard as you possibly can. Stacking the deck IS as much of the game as playing is. Only losers play fair." (2026) [V117]
+118. "You're meant to go do shit, not think about why you're not happy in a room alone by yourself." (2026) [V118]
+119. "If you don't like your 2026 receipts, change how you spend your time and who you spend it with. Which means getting rid of bad people, places, and activities that no longer serve you, even if they call you names and tell you you've changed. Because hopefully, you have." (2026) [V119]
 
 ### Books (free audiobooks, read by me)
 
