@@ -139,6 +139,9 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 104. "either sell extremely expensive to a select few or something super cheap to everyone. The middle is where people die." (2026, podcast) [V104]
 105. "our data shows that 66% of business owners work on the wrong thing." (2026, podcast) [V105]
 110. "every elite team is built through elimination, not addition." (2026, podcast) [V110]
+
+### YouTube Shorts (my channel, hot-seat clips; machine transcripts)
+
 122. "When I sell, I sell in a consultative manner." (2026, YouTube) [V122]
 123. "If you're asking me what's wrong with your SEO or AEO, that's like asking the secretary, what's wrong with your heart?" (2026, YouTube) [V123]
 124. "I went from six to zero in 90 days. And I sold the six for the price of one." (2026, YouTube) [V124]
