@@ -61,6 +61,8 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Products sell on results from simplicity; services sell on results from skill. (2024) [O43]
 - It's easier to negotiate kindly when you carry the bigger stick. (2024) [O44]
 - Good salesmen try to sell harder; great salesmen try to make buying easier. (2026) [O217]
+- A younger salesperson should not be expected to close like I do. I sell consultatively, from authority and deep product knowledge. Someone young selling a much bigger business owner cannot do that, so they should follow a different process: like a secretary getting you in with the surgeon, their job is to make sure you are a good fit and that we can actually help you. (2026, YouTube) [O226]
+
 
 ## Money models and retention
 
@@ -71,6 +73,8 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Advertise the dream outcome, not the features. (2025) [O49]
 - Build a reorder business, not a first-time sales business. (2022) [O50]
 - Impatience makes you force growth with marketing, then sell a bad product to keep up with payroll. (2022) [O51]
+- The easiest upsells are more of what you just offered, a better version of it, or something new and complementary. One of the easiest moves is to ask what else you can do to make it easier for them, and then sell that. (2026, YouTube) [O227]
+
 
 ## Hiring, team and partners
 
@@ -105,6 +109,8 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Being good at the basics makes you advanced. (2022) [O73]
 - You can't get big goals while refusing to sacrifice small ones. (2026) [O74]
 - Makers and managers need different calendars; for managers an empty slot is lost opportunity, makers can't make in 30-60 minute chunks. (2025) [O179]
+- Be willing to give up the good for the great. Holding onto a lower-margin business can keep you from making much more somewhere else. I went from six gyms to zero in 90 days and sold the six for the price of one, because I thought Gym Launch was going to work. (2026, YouTube) [O228]
+
 
 ## AI
 
@@ -137,6 +143,8 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Shrink the gap between thinking you should do something and doing it; that's personal power. (2024) [O88]
 - Hard work is required but not a guarantee; you also have to get better. (2026) [O89]
 - Work hard to find what works, then work smart; the debate is avoidance. (2025) [O90]
+- The best time to work is when no one else is. (2026) [O224]
+
 
 ## Discipline and behavior
 
@@ -150,6 +158,8 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Judge yourself on actions, not thoughts. (2023) [O97]
 - Don't ruminate alone in a room about why you're unhappy; you're meant to go do things, not overthink with too much free time. (2026) [O222]
 - If you don't like your results, change how you spend your time and who you spend it with—drop people, places, and activities that no longer serve you even if they accuse you of changing. (2026) [O223]
+- No one is going to believe in you for you. You have to do that for your own damn self. (2026) [O225]
+
 
 ## Courage, fear, failure and fuel
 

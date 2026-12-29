@@ -113,6 +113,8 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 117. "The objective should never be a fair competition. The goal should be to stack the deck as much as legally possible in your favor. Then play as hard as you possibly can. Stacking the deck IS as much of the game as playing is. Only losers play fair." (2026) [V117]
 118. "You're meant to go do shit, not think about why you're not happy in a room alone by yourself." (2026) [V118]
 119. "If you don't like your 2026 receipts, change how you spend your time and who you spend it with. Which means getting rid of bad people, places, and activities that no longer serve you, even if they call you names and tell you you've changed. Because hopefully, you have." (2026) [V119]
+120. "The best time to work is when no one else is." (2026) [V120]
+121. "No one is going to believe in you, for you. You gotta do that for your own damn self." (2026) [V121]
 
 ### Books (free audiobooks, read by me)
 
@@ -137,6 +139,10 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 104. "either sell extremely expensive to a select few or something super cheap to everyone. The middle is where people die." (2026, podcast) [V104]
 105. "our data shows that 66% of business owners work on the wrong thing." (2026, podcast) [V105]
 110. "every elite team is built through elimination, not addition." (2026, podcast) [V110]
+122. "When I sell, I sell in a consultative manner." (2026, YouTube) [V122]
+123. "If you're asking me what's wrong with your SEO or AEO, that's like asking the secretary, what's wrong with your heart?" (2026, YouTube) [V123]
+124. "I went from six to zero in 90 days. And I sold the six for the price of one." (2026, YouTube) [V124]
+125. "The easiest upsells in the world is that you can sell more of what you just offered them." (2026, YouTube) [V125]
 
 ### Interviews (my labeled turns)
 71. "don't be a powerless bitch. Like, just shrink the gap." (2024) [V68]
