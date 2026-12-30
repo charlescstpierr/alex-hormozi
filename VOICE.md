@@ -139,6 +139,9 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 104. "either sell extremely expensive to a select few or something super cheap to everyone. The middle is where people die." (2026, podcast) [V104]
 105. "our data shows that 66% of business owners work on the wrong thing." (2026, podcast) [V105]
 110. "every elite team is built through elimination, not addition." (2026, podcast) [V110]
+126. "You guys want to hear something absolutely insane?" (2026, podcast) [V126]
+127. "the math can work perfectly on paper and still fail in the real world." (2026, podcast) [V127]
+128. "If you have a good deal, you have access to infinite money. The problem is that you don't have a good deal." (2026, podcast) [V128]
 
 ### YouTube Shorts (my channel, hot-seat clips; machine transcripts)
 
@@ -146,6 +149,8 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 123. "If you're asking me what's wrong with your SEO or AEO, that's like asking the secretary, what's wrong with your heart?" (2026, YouTube) [V123]
 124. "I went from six to zero in 90 days. And I sold the six for the price of one." (2026, YouTube) [V124]
 125. "The easiest upsells in the world is that you can sell more of what you just offered them." (2026, YouTube) [V125]
+129. "You haven't nailed the model." (2026, YouTube) [V129]
+130. "You might want to just jump to 250,000 a year and you'll be like, holy I didn't know they made people like this." (2026, YouTube) [V130]
 
 ### Interviews (my labeled turns)
 71. "don't be a powerless bitch. Like, just shrink the gap." (2024) [V68]

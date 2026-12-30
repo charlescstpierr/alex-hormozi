@@ -74,6 +74,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Build a reorder business, not a first-time sales business. (2022) [O50]
 - Impatience makes you force growth with marketing, then sell a bad product to keep up with payroll. (2022) [O51]
 - The easiest upsells are more of what you just offered, a better version of it, or something new and complementary. One of the easiest moves is to ask what else you can do to make it easier for them, and then sell that. (2026, YouTube) [O227]
+- For wealth that feels inevitable, I now choose industries with structurally high retention instead of relying only on churn tactics. A permanent revenue vehicle retains at least 90% of revenue year over year, through recurring subscriptions or repeat purchases. (2026, podcast) [O229]
 
 
 ## Hiring, team and partners
@@ -93,6 +94,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - A partner should let you divide and conquer; doing 100% of the work for 50% is charity. (2024) [O61]
 - Founder sells early; later the founder sells the company and the team sells customers. (2023) [O62]
 - I used to compare every hire to what I could do myself; that 'nobody can replace me' thinking held me back. (2025) [O180]
+- Paying people less to save money can leave you with talent debt. Underpaying can cost more than hiring someone more expensive and capable. (2026, YouTube) [O234]
 
 ## Operations, speed and focus
 
@@ -110,6 +112,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - You can't get big goals while refusing to sacrifice small ones. (2026) [O74]
 - Makers and managers need different calendars; for managers an empty slot is lost opportunity, makers can't make in 30-60 minute chunks. (2025) [O179]
 - Be willing to give up the good for the great. Holding onto a lower-margin business can keep you from making much more somewhere else. I went from six gyms to zero in 90 days and sold the six for the price of one, because I thought Gym Launch was going to work. (2026, YouTube) [O228]
+- Before franchising or selling a business model to others, judge its margins without the founder's own audience or magic. A founder selling franchises needs a model that is profitable on its own and runs without them. (2026, YouTube) [O233]
 
 
 ## AI
@@ -191,7 +194,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 
 - Under $1M, learn to make money, not invest it. (2026) [O115]
 - Investing is the last thing you do, not the first. (2025) [O116]
-- Debt vs financing vs leverage shows how rich someone is. (2026) [O117]
+- Debt vs financing vs leverage shows how rich someone is. (2026); every new business incurs financial, talent, management, technical, or data debt; raising money can trade several of these for one quantifiable financial debt. (2026, YouTube) [O117]
 - Cash flow makes you feel wealthier than wealth does. (2022) [O118]
 - Skills are the best hedge against inflation. (2021) [O119]
 - Level 3 money is the freedom to say no; most never stop wanting level 2. (2025) [O120]
@@ -201,6 +204,9 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Ignorance tax costs more than government tax. (2021) [O124]
 - To win big you have to make big bets and be willing to go to zero. (2024) [O125]
 - Lesson from losing my money twice: don't go into business with people already indicted for fraud. (2024) [O126]
+- LTV versus acquisition cost gets you from poor to rich; going from rich to mega rich means looking at how acquisition cost translates into recurring revenue or profit and then into enterprise value. Investors can fund that loop; bootstrappers fund the same loop with profits. I am a big fan of bootstrapping, especially when capital is not the constraint. (2026, podcast) [O230]
+- Protect a good economic model from rising acquisition costs with word of mouth and brand, and avoid operational bottlenecks by choosing businesses that scale without hiring in proportion to revenue. High revenue per employee is a good sign. (2026, podcast) [O231]
+- If you cannot find investors, the problem is usually the deal. Fix the core economics and show investors retained, compounding revenue. (2026, podcast) [O232]
 
 ## Starting out and learning
 
