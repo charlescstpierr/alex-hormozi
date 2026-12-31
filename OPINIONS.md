@@ -25,6 +25,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Mega wealth comes from your standards exceeding your customer's. (2026) [O16]
 - I reverse-engineer pricing from the value equation (dream outcome, likelihood, time, effort). (2020) [O17]
 - Business goal is making money, not getting people to buy. (2023) [O18]
+- In a hot-seat on pricing, I wouldn't use a small price ladder: for fractal pricing to work the next tier needs to be about five times the price, and a 20% step is too undifferentiated. An annual retainer should be de minimis, a rounding error, positioned as insurance and as an excuse to meet every year, with continuity so the relationship stacks. (2026, YouTube short, my answer to a caller) [O237]
 
 ## Leads and advertising
 
@@ -113,6 +114,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Makers and managers need different calendars; for managers an empty slot is lost opportunity, makers can't make in 30-60 minute chunks. (2025) [O179]
 - Be willing to give up the good for the great. Holding onto a lower-margin business can keep you from making much more somewhere else. I went from six gyms to zero in 90 days and sold the six for the price of one, because I thought Gym Launch was going to work. (2026, YouTube) [O228]
 - Before franchising or selling a business model to others, judge its margins without the founder's own audience or magic. A founder selling franchises needs a model that is profitable on its own and runs without them. (2026, YouTube) [O233]
+- On a hot-seat about exiting a tattoo business versus coaching studio owners: those goals conflict. One path is the information/coaching side, harder to sell unless it is mechanized but more money in the short term; the other is growing the corporate brand, easier to sell later but slower. I don't see one way as right or wrong; the question is which you'd be happier about looking back at 85. (2026, YouTube short, my turns with a caller) [O238]
 
 
 ## AI
@@ -163,8 +165,6 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - If you don't like your results, change how you spend your time and who you spend it with—drop people, places, and activities that no longer serve you even if they accuse you of changing. (2026) [O223]
 - No one is going to believe in you for you. You have to do that for your own damn self. (2026) [O225]
 - When I stare down how much work I have and self-pity and reasons to do it later start multiplying, I tell myself "Confront the work." It's a small mental saying that helps me headbutt it and move forward. (2026, X) [O236]
-- In a hot-seat on pricing, I wouldn't use a small price ladder: for fractal pricing to work the next tier needs to be about five times the price, and a 20% step is too undifferentiated. An annual retainer should be de minimis, a rounding error, positioned as insurance and as an excuse to meet every year, with continuity so the relationship stacks. (2026, YouTube short, my answer to a caller) [O237]
-- On a hot-seat about exiting a tattoo business versus coaching studio owners: those goals conflict. One path is the information/coaching side, harder to sell unless it is mechanized but more money in the short term; the other is growing the corporate brand, easier to sell later but slower. I don't see one way as right or wrong; the question is which you'd be happier about looking back at 85. (2026, YouTube short, my turns with a caller) [O238]
 
 ## Courage, fear, failure and fuel
 
