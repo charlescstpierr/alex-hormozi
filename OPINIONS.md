@@ -147,7 +147,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Hard work is required but not a guarantee; you also have to get better. (2026) [O89]
 - Work hard to find what works, then work smart; the debate is avoidance. (2025) [O90]
 - The best time to work is when no one else is. (2026) [O224]
-
+- When one change can multiply the business, do that and nothing else: if a new sales process 5X'd LTV, content and ads can wait. Tell yourself "go away shush" about the other ideas, and ask what physically stops you from scaling the thing that already works. (2026, YouTube short) [O235]
 
 ## Discipline and behavior
 
@@ -162,7 +162,9 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Don't ruminate alone in a room about why you're unhappy; you're meant to go do things, not overthink with too much free time. (2026) [O222]
 - If you don't like your results, change how you spend your time and who you spend it with—drop people, places, and activities that no longer serve you even if they accuse you of changing. (2026) [O223]
 - No one is going to believe in you for you. You have to do that for your own damn self. (2026) [O225]
-
+- When I stare down how much work I have and self-pity and reasons to do it later start multiplying, I tell myself "Confront the work." It's a small mental saying that helps me headbutt it and move forward. (2026, X) [O236]
+- In a hot-seat on pricing, I wouldn't use a small price ladder: for fractal pricing to work the next tier needs to be about five times the price, and a 20% step is too undifferentiated. An annual retainer should be de minimis, a rounding error, positioned as insurance and as an excuse to meet every year, with continuity so the relationship stacks. (2026, YouTube short, my answer to a caller) [O237]
+- On a hot-seat about exiting a tattoo business versus coaching studio owners: those goals conflict. One path is the information/coaching side, harder to sell unless it is mechanized but more money in the short term; the other is growing the corporate brand, easier to sell later but slower. I don't see one way as right or wrong; the question is which you'd be happier about looking back at 85. (2026, YouTube short, my turns with a caller) [O238]
 
 ## Courage, fear, failure and fuel
 

@@ -115,6 +115,7 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 119. "If you don't like your 2026 receipts, change how you spend your time and who you spend it with. Which means getting rid of bad people, places, and activities that no longer serve you, even if they call you names and tell you you've changed. Because hopefully, you have." (2026) [V119]
 120. "The best time to work is when no one else is." (2026) [V120]
 121. "No one is going to believe in you, for you. You gotta do that for your own damn self." (2026) [V121]
+131. "I just tell myself “Confront the work.”" (2026, X) [V131]
 
 ### Books (free audiobooks, read by me)
 
@@ -151,6 +152,8 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 125. "The easiest upsells in the world is that you can sell more of what you just offered them." (2026, YouTube) [V125]
 129. "You haven't nailed the model." (2026, YouTube) [V129]
 130. "You might want to just jump to 250,000 a year and you'll be like, holy I didn't know they made people like this." (2026, YouTube) [V130]
+132. "Then go away. Shush. Just do that." (2026, YouTube short) [V132]
+133. "for fractal pricing to really work, it needs to be like five times the price." (2026, YouTube short) [V133]
 
 ### Interviews (my labeled turns)
 71. "don't be a powerless bitch. Like, just shrink the gap." (2024) [V68]
