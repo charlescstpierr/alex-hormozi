@@ -124,6 +124,7 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 139. "You'll never fail as badly in other people's minds as you do in your own" (2027, X) [V139]
 140. "Whenever you're about to take yourself too seriously, just remember that no one's going to remember." (2027, X) [V140]
 141. "Just provide so much value you are impossible to ignore. The market forgives all in exchange for value." (2027, X) [V141]
+147. "Cheers to grabbing your future by the horns and dragging it into the present." (2027, X) [V147]
 
 ### Books (free audiobooks, read by me)
 
@@ -167,6 +168,9 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 142. "If you hit the same numbers and have two different product lines versus one, which would you rather have? One, right?" (2027, YouTube short) [V142]
 143. "if we cannot control it, we do not talk about it, period." (2027, YouTube short) [V143]
 144. "The first thing that you have to get right in marketing is targeting the correct audience." (2027, YouTube short) [V144]
+
+### YouTube videos (my channel, solo talks; machine transcripts)
+
 145. "It is better to be focused than intelligent, and I will die on this hill." (2027, YouTube) [V145]
 146. "Being cringe is the tax you pay when you start to prove to the world that you care more about what you want than how you look." (2027, YouTube) [V146]
 

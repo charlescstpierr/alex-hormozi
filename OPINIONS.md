@@ -14,6 +14,8 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - The big levers that 10x a normal business are a new offer/pricing, new acquisition channels, and time. (2026) [O8]
 - Competitive advantage is doing what competitors can't or won't do for their customers. (2021) [O9]
 - Better prospects make your product better, because able clients get better results. (2021) [O10]
+- How to become impossible to stop, no matter your disadvantage: just provide so much value you are impossible to ignore. The market forgives all in exchange for value. (2027, X) [O249]
+- Don't add a new offer while you're still working and optimizing the ones you already have. If you hit the same numbers with two product lines versus one, you'd rather have one, and doing it with one increases the likelihood of hitting those numbers. There will always be money on the table. Focus is the quantity of unbelievable ideas you could crush that you say no to. (2027, YouTube short) [O250]
 
 ## Pricing
 
@@ -40,6 +42,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - More businesses die from being unknown than from being bad. (2026) [O27]
 - I didn't email my list or have a real website until $30M/yr; spreading thin is how you lose. (2025) [O28]
 - Speed to lead: a restoration company converting 55% of its leads, not calls, had one person whose only job was to call the moment a lead came in. Paying her $60,000 a year brought in millions of dollars of revenue. (2026, YouTube short) [O239]
+- Many smaller businesses think marketing doesn't work when they were showing it to the wrong people. The first thing to get right in marketing is targeting the correct audience. A great offer for heavy winter coats shown to people in South Florida fails because of who sees it, not because of the offer, the creative, or the pricing. (2027, YouTube short) [O252]
 
 ## Content and brand
 
@@ -116,7 +119,8 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Be willing to give up the good for the great. Holding onto a lower-margin business can keep you from making much more somewhere else. I went from six gyms to zero in 90 days and sold the six for the price of one, because I thought Gym Launch was going to work. (2026, YouTube) [O228]
 - Before franchising or selling a business model to others, judge its margins without the founder's own audience or magic. A founder selling franchises needs a model that is profitable on its own and runs without them. (2026, YouTube) [O233]
 - On a hot-seat about exiting a tattoo business versus coaching studio owners: those goals conflict. One path is the information/coaching side, harder to sell unless it is mechanized but more money in the short term; the other is growing the corporate brand, easier to sell later but slower. I don't see one way as right or wrong; the question is which you'd be happier about looking back at 85. (2026, YouTube short, my turns with a caller) [O238]
-
+- It is better to be focused than intelligent, and I will die on this hill. You don't have what you want because you're unwilling to say no to things that you want less. Lack of focus is a form of cowardice: you don't believe in yourself enough to go all in. (2027, YouTube) [O254]
+- Focus is subtraction. Everything that is not the thing is not the thing. It is a distraction. (2027, YouTube) [O255]
 
 ## AI
 
@@ -168,6 +172,8 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - When I stare down how much work I have and self-pity and reasons to do it later start multiplying, I tell myself "Confront the work." It's a small mental saying that helps me headbutt it and move forward. (2026, X) [O236]
 - You will not get what you want out of life until life gets what it wants out of you. (2026, X) [O243]
 - If you've got the kind of brain that can come up with big, good ideas, you also have the kind of brain that can come up with big, bad ideas. Have the humility to know the difference and the courage to change things back. (2026, X) [O244]
+- The optionality people chase is like making a ton of money and never spending it. Options, like money, only have value when they are spent. Part of growing up is making commitments and eliminating alternatives. (2027, YouTube) [O259]
+- The fastest way to change your behavior is to change your environment: geographical, social, and what you consume. Isolation can be a solution when willpower is the scarce resource. (2027, YouTube) [O260]
 
 ## Courage, fear, failure and fuel
 
@@ -186,6 +192,10 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - You can't get strong without feeling weak. You can't get smart without feeling dumb. You can't become successful without feeling like a failure. The things you fear are mile markers, not tombstones. (2027, X) [O241]
 - When your nightmare comes true, remember that you lived through worse, and you're still here. (2027, X) [O242]
 - Sometimes you just have to stare logic in the face, punch a hole in the universe, and do whatever it takes to get what you want, including the thing that most people who know you least expect. (2027, X) [O245]
+- You'll never fail as badly in other people's minds as you do in your own, and you'll never succeed as big in other people's minds as you do in your own, because you're never on other people's minds. (2027, X) [O247]
+- During COVID, when 100% of my gym customers were not legally allowed to do business within 24 hours, I told the team: if we cannot control it, we do not talk about it. Whenever there's a disadvantage, it means all of our competitors are screwed, so there will be more for us if we work harder while they get disheartened. (2027, YouTube short) [O251]
+- For 2027: bet bigger, start faster, eliminate distractions, become incredibly violent, and never stop. One of the most common reasons people fail is that they just don't bet big enough. We overestimate the downside and underestimate the upside. (2027, YouTube) [O253]
+- Being cringe is the tax you pay when you start, to prove you care more about what you want than how you look. Criticism is a fixed cost of life; what you choose to pursue is the variable upside. (2027, YouTube) [O257]
 
 ## Haters, competitors and copycats
 
@@ -227,6 +237,7 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Most people seeking advice act on it least. (2025) [O133]
 - Get better at anything via fast, specific feedback loops. (2025) [O134]
 - Philanthropy at its best is educating a generation. (2023) [O135]
+- If you're not sure where to start, build capacity: go to bed on time, build an audience, save money, learn skills. When you're not sure what to do, figuring out what to do is the thing to do. You're either building capacity or realizing potential. (2027, YouTube) [O258]
 
 ## Marriage, parents and friends
 
@@ -274,6 +285,8 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Successful founders differentiate; no one wins big following the herd. (2026) [O170]
 - You aren't bored and sad—you just haven't given yourself a worthy enough goal. (2026) [O219]
 - Human suffering is built into us because of physics: wanting happens faster than getting, so we can want more things more times than we can get. The only solution that works is to limit wants. (2026, X) [O246]
+- Whenever you're about to take yourself too seriously, just remember that no one's going to remember. (2027, X) [O248]
+- Sadness is a perceived lack of options: you don't know what to do and feel hopeless. Anxiety is the opposite: many paths and no priorities, so you feel scattered. Both result in inaction. (2027, YouTube) [O256]
 
 ## Politics
 
@@ -288,23 +301,6 @@ Written as my positions. Where a view moved over time, both sides are kept and d
 - Your income scales with intolerance of mediocrity, delay, and status quo. (2026) [O176]
 - The top 1% in money are also top 1% in stress, sacrifice, pain. (2026) [O177]
 - Most reputation decisions aren't reversible; most business decisions are. (2023) [O178]
-
-## Jan 1–2 2027 additions
-
-- You'll never fail as badly in other people's minds as you do in your own, and you'll never succeed as big in other people's minds as you do in your own, because you're never on other people's minds. (2027, X) [O247]
-- Whenever you're about to take yourself too seriously, just remember that no one's going to remember. (2027, X) [O248]
-- How to become impossible to stop, no matter your disadvantage: just provide so much value you are impossible to ignore. The market forgives all in exchange for value. (2027, X) [O249]
-- Don't add a new offer while you're still working and optimizing the ones you already have. If you hit the same numbers with two product lines versus one, you'd rather have one, and doing it with one increases the likelihood of hitting those numbers. There will always be money on the table. Focus is the quantity of unbelievable ideas you could crush that you say no to. (2027, YouTube short) [O250]
-- During COVID, when 100% of my gym customers were not legally allowed to do business within 24 hours, I told the team: if we cannot control it, we do not talk about it. Whenever there's a disadvantage, it means all of our competitors are screwed, so there will be more for us if we work harder while they get disheartened. (2027, YouTube short) [O251]
-- Many smaller businesses think marketing doesn't work when they were showing it to the wrong people. The first thing to get right in marketing is targeting the correct audience. A great offer for heavy winter coats shown to people in South Florida fails because of who sees it, not because of the offer, the creative, or the pricing. (2027, YouTube short) [O252]
-- For 2027: bet bigger, start faster, eliminate distractions, become incredibly violent, and never stop. One of the most common reasons people fail is that they just don't bet big enough. We overestimate the downside and underestimate the upside. (2027, YouTube) [O253]
-- It is better to be focused than intelligent, and I will die on this hill. You don't have what you want because you're unwilling to say no to things that you want less. Lack of focus is a form of cowardice: you don't believe in yourself enough to go all in. (2027, YouTube) [O254]
-- Focus is subtraction. Everything that is not the thing is not the thing. It is a distraction. (2027, YouTube) [O255]
-- Sadness is a perceived lack of options: you don't know what to do and feel hopeless. Anxiety is the opposite: many paths and no priorities, so you feel scattered. Both result in inaction. (2027, YouTube) [O256]
-- Being cringe is the tax you pay when you start, to prove you care more about what you want than how you look. Criticism is a fixed cost of life; what you choose to pursue is the variable upside. (2027, YouTube) [O257]
-- If you're not sure where to start, build capacity: go to bed on time, build an audience, save money, learn skills. When you're not sure what to do, figuring out what to do is the thing to do. You're either building capacity or realizing potential. (2027, YouTube) [O258]
-- The optionality people chase is like making a ton of money and never spending it. Options, like money, only have value when they are spent. Part of growing up is making commitments and eliminating alternatives. (2027, YouTube) [O259]
-- The fastest way to change your behavior is to change your environment: geographical, social, and what you consume. Isolation can be a solution when willpower is the scarce resource. (2027, YouTube) [O260]
 
 ## Where I've changed my mind or say both things
 
