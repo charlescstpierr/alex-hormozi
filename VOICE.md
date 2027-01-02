@@ -116,6 +116,14 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 120. "The best time to work is when no one else is." (2026) [V120]
 121. "No one is going to believe in you, for you. You gotta do that for your own damn self." (2026) [V121]
 131. "I just tell myself “Confront the work.”" (2026, X) [V131]
+134. "When in doubt in business, just help." (2027, X) [V134]
+135. "The things you fear are mile markers not tombstones." (2027, X) [V135]
+136. "You will not get what you want out of life until life gets what it wants out of you." (2026, X) [V136]
+137. "The only solution that works is to limit wants." (2026, X) [V137]
+
+139. "You'll never fail as badly in other people's minds as you do in your own" (2027, X) [V139]
+140. "Whenever you're about to take yourself too seriously, just remember that no one's going to remember." (2027, X) [V140]
+141. "Just provide so much value you are impossible to ignore. The market forgives all in exchange for value." (2027, X) [V141]
 
 ### Books (free audiobooks, read by me)
 
@@ -154,6 +162,13 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 130. "You might want to just jump to 250,000 a year and you'll be like, holy I didn't know they made people like this." (2026, YouTube) [V130]
 132. "Then go away. Shush. Just do that." (2026, YouTube short) [V132]
 133. "for fractal pricing to really work, it needs to be like five times the price." (2026, YouTube short) [V133]
+138. "She just has to make three calls a day at the moment the leads come in." (2026, YouTube short) [V138]
+
+142. "If you hit the same numbers and have two different product lines versus one, which would you rather have? One, right?" (2027, YouTube short) [V142]
+143. "if we cannot control it, we do not talk about it, period." (2027, YouTube short) [V143]
+144. "The first thing that you have to get right in marketing is targeting the correct audience." (2027, YouTube short) [V144]
+145. "It is better to be focused than intelligent, and I will die on this hill." (2027, YouTube) [V145]
+146. "Being cringe is the tax you pay when you start to prove to the world that you care more about what you want than how you look." (2027, YouTube) [V146]
 
 ### Interviews (my labeled turns)
 71. "don't be a powerless bitch. Like, just shrink the gap." (2024) [V68]
@@ -164,4 +179,3 @@ Verbatim from my posts, books and talks. Spoken quotes come from machine transcr
 76. "Investing is the last thing you do, not the first thing you do." (2025) [V73]
 77. "I hated being a wantrepreneur. I hated being a wannabe." (2023) [V74]
 78. "Anything that looks easy only looks easy because you haven't done it yet. No one is more confident than the ignorant." (2026) [V75]
-
